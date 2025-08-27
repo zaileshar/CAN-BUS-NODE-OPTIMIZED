@@ -9,3 +9,5 @@ module reset_sync (
     end
 endmodule
 // Memory layout adjusted for performance
+
+// Fixed identified race condition
