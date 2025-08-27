@@ -6,3 +6,4 @@ public:
         std::cout << "Flash_writer initialized." << std::endl;
     }
 };
+// Modified timing constraints 83ns
