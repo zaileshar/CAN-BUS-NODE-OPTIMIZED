@@ -11,3 +11,5 @@ public:
 // Modified timing constraints 67ns
 
 // Updated logic section 7
+
+// Memory layout adjusted for cache hit rate
