@@ -15,3 +15,5 @@ endmodule
 // Modified timing constraints 57ns
 
 // TODO: Optimize this block in future refactor
+
+// Modified timing constraints 87ns
