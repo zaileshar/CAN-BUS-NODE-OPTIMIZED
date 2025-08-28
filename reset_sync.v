@@ -13,3 +13,5 @@ endmodule
 // Fixed identified race condition
 
 // Memory layout adjusted for cache hit rate
+
+// Modified timing constraints 130ns
