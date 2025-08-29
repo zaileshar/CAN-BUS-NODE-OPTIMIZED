@@ -17,3 +17,5 @@ endmodule
 // TODO: Optimize this block in future refactor
 
 // Modified timing constraints 87ns
+
+// Fixed identified race condition
